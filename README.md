@@ -1,6 +1,6 @@
 # HEAD  
 
-hey bro, 还在为配置 `VS Code` 而烦恼吗，还在为无法看懂 `codeforces` 而忧愁吗，那可太巧了，这篇文档就是为你而生！！！如果你是入门 `ACMer` 想要配置一些配置，看我准没错（有错也不是我的锅（bushi）反正老铁，你就看吧，一看一个不吱声。  
+hey bro, 还在为配置 `VS Code` 而烦恼吗，还在为无法看懂 `codeforces` 而忧愁吗，那可太巧了，这篇文档就是为你而生！！！如果你是入门 `ACMer` 想要配置一些配置，看我准没错（有错也不是我的锅（bushi）反正老铁，你就看吧，一看一个不吱声。 (仅为oi竞赛选手提供参考使用，开发方向请勿选择此文档作为配置教程，具体详解可以先行观摩 [C++万能头std大神能不能收收味?](https://www.bilibili.com/video/BV1WKxgzJEpv?vd_source=e71634d941afa0d48d733a07818bd474) ，讲的不无道理)  
 
 
 # 1. VScode 配置  
@@ -14,7 +14,7 @@ hey bro, 还在为配置 `VS Code` 而烦恼吗，还在为无法看懂 `codefor
 
 以下是安装时的一些勾选项，此文档是建议全都勾选  
 
-![alt text](image-1.png){width=450px}  
+![alt text](/png/image-1.png){width=450px}  
 
 ---
 
@@ -22,13 +22,13 @@ hey bro, 还在为配置 `VS Code` 而烦恼吗，还在为无法看懂 `codefor
 
 安装好过后刚打开会看到如下界面：  
 
-![alt text](image-2.png){width=800px}  
+![alt text](/png/image-2.png){width=800px}  
 
 此时你的 VSCode 仅仅只是一个外观比记事本高级的内置copilot的 **文本编辑器** 而已，右上角有叉号，关闭掉copilot，接下来的所有操作你都可以理解为在装饰这个记事本软件，让它变得能够打败大多数的编辑器。  
 
 ---
 
-请注意，虽然 **VSCode内置有copilot** ，也就是代码智能体，但是，作者并不推荐使用它，甚至是一切能够自动生成代码逻辑的代码智能体都不推荐使用，因为你人本身才是 `ACMer` ， AI 并**不能**代替你，在后续的真实比赛环境中，一切的 AI 都是禁用的，要是平常经常刷题都使用，那一定会形成依赖性，以至于变成一个人人唾弃的 **`cheater`** 。当然也不是说完全不允许使用，**在进行项目开发时它是你的得力助手**，在这里只是说它的代码自动生成功能是一个让 `ACMer` 变成 **`废物`** 的利刃，所以当你在刷题时请务必关闭一切代码生成智能体，至于AI的其他功能以及对于算法知识的答疑解惑，老铁还是很推荐的。  
+请注意，虽然 **VSCode内置有copilot** ，也就是代码智能体，但是，作者并不推荐使用它，甚至是一切能够自动生成代码逻辑的代码智能体都不推荐使用，因为你人本身才是 `ACMer` ， AI 并**不能**代替你，在后续的真实比赛环境中，一切的 AI 都是禁用的，要是平常经常刷题都使用，那一定会形成依赖性，以至于变成一个人人唾弃的 **`cheater`** 。当然也不是说完全不允许使用，**在进行项目开发时它是你的得力助手**，在这里只是说它的代码自动生成功能是一个让 `ACMer` 变成 **`废物`** 的利刃，所以当你在刷题时请务必关闭一切代码生成智能体，至于AI的其他功能以及对于算法知识的答疑解惑也就是，算法学习或者学习上有什么困扰的问题，问他大概率是效率最高的。  
 
 ---
 
@@ -36,11 +36,11 @@ hey bro, 还在为配置 `VS Code` 而烦恼吗，还在为无法看懂 `codefor
 
 首先打开插件市场直接搜索 Chinese ，即可安装  
 
-![alt text](image-3.png){width=800px}  
+![alt text](/png/image-3.png){width=800px}  
 
 下载好后的弹窗直接确认重启并切换语言即可  
 
-![alt text](image-4.png){width=400px}  
+![alt text](/png/image-4.png){width=400px}  
 
 再次打开，可以发现界面都变成了中文，那就很利于交互了  
 
@@ -56,27 +56,37 @@ hey bro, 还在为配置 `VS Code` 而烦恼吗，还在为无法看懂 `codefor
 
 点击 [这里](https://github.com/niXman/mingw-builds-binaries/releases) 可以直接跳转到 github 的 mingw64 工具下载页面(这里选择使用 w64devkit 管理 MinGW64 ，w64devkit 是一个 “portable” 的 C / C++ / Fortran 开发套件，包含 Mingw-w64 的编译器工具链，还带有调试器 GDB、Make、busybox 等)。在页面往下翻翻可以找到：  
 
-![alt text](image-5.png){width=800px}  
+![alt text](/png/image-5.png){width=800px}  
 
 如果你的电脑是 win10+ ，而且是 `64位` 系统，那么直接点击下载与红框内名字类似的 `.7z` 文件即可，其余系统请自行查阅合适的版本。  
 
 下载好过后，找一个文件夹进行解压即可（位置随意但是请注意，文件夹以及文件路径不能包含任何中文或者空格，也就是不能放到 Program File 文件夹的原因）  
 
+
+
+---
+
+此处请注意：有的同学解压好了过后，喜欢把 `bin` 文件夹单独拎出来，此乃大忌，因为 `bin` 文件夹里只是可执行文件，它需要的很多依赖比如说头文件之类的啊，都在这个压缩包里！！所以说，给这个压缩包找一个平静的小角落整个解压丢进去放那就行了
+
+---
+
+
+
 解压好过后，请记住地址，点进去找到 `bin` 文件夹，然后复制一下文件夹路径，如下图如所示的路径：  
 
-![alt text](image-6.png){width=800px}  
+![alt text](/png/image-6.png){width=800px}  
 
 然后按下 `win` 键搜索 `环境变量` 即可看到有 `编辑系统环境变量` 的匹配项，点进去过后按照以下操作进行即可：  
 
-![alt text](image-7.png){width=800px}  
+![alt text](/png/image-7.png){width=800px}  
 
 完成上述图片步骤过后，就看下图：  
 
-![alt text](image-8.png){width=800px}  
+![alt text](/png/image-8.png){width=800px}  
 
 此时我们在桌面上打开终端，然后输入命令 `g++ --version` 如果出现版本号信息，那么现在你的电脑就能够开始编译你自己写的 `C/C++` 的源文件了！  
 
-![alt text](image-9.png){width=600px}  
+![alt text](/png/image-9.png){width=600px}  
 
 至此，你就正式配置好了你电脑的 `C/C++` 的编译器，就可以开始配置 `VSCode` 啦!
 
@@ -95,8 +105,8 @@ hey bro, 还在为配置 `VS Code` 而烦恼吗，还在为无法看懂 `codefor
 
 接下来按照下面的图文操作进行即可：  
 
-![alt text](image-10.png){width=800px}  
-![alt text](image-11.png){width=800px}  
+![alt text](/png/image-10.png){width=800px}  
+![alt text](/png/image-11.png){width=800px}  
 
 安装好过后可能会有弹窗提示切换到预发行版本，不用管它直接关掉就好  
 
@@ -114,21 +124,21 @@ int main(){
 
 然后再在右上角选择 `Run C/C++ File` ：  
 
-![alt text](image-12.png){width=400px}  
+![alt text](/png/image-12.png){width=400px}  
 
 然后选择如图第一个：  
 
-![alt text](image-13.png){width=600px}  
+![alt text](/png/image-13.png){width=600px}  
 
 然后等待它编译运行完成，即可在下方的终端里看到输出的结果，同时右侧出现 vscode 在当前目录下的工作区的配置文件夹，也就是 `.vscode` 文件夹（**很重要**）和一个可执行的 `.exe` 文件，这个可执行文件就是从你的源代码编译而来  
 
-![alt text](image-14.png){width=800px}  
+![alt text](/png/image-14.png){width=800px}  
 
-到这里，有很多同学可能会开始有别的念头，比如，其它的软件运行代码都有个黑框框，为什么这里没有黑框框直接就在下面吐出来了，其实那个黑框框就是终端，而这里下面的这个东西也是终端，只不过是内置在 `VSCode` 里面的终端而已，要是有的同学用不习惯，在 `VSCode` 设置里面可以修改，可以自行寻找解决办法。但是，对于打算法竞赛的同学，我实在是不推荐使用黑框框以及终端来查看代码的运行结果，因为效率太低，赛场上可是争分夺秒，你还在黑框框里面慢慢输样例呢，隔壁队签到题都 AC 了你都没输完，至于用什么，先卖个关子，待会儿会进行配置。  
+到这里，有很多同学可能会开始有别的念头，比如，其它的软件运行代码都有个黑框框，为什么这里没有黑框框直接就在下面吐出来了，其实那个黑框框就是终端，而这里下面的这个东西也是终端，只不过是内置在 `VSCode` 里面的终端而已，要是有的同学用不习惯，在 `VSCode` 设置里面可以修改，可以自行寻找解决办法。但是，对于打算法竞赛的同学，我实在是不推荐使用黑框框以及终端来查看代码的运行结果，因为效率太低，赛场上可是争分夺秒，你还在黑框框里面慢慢输样例呢，隔壁队签到题都 AC 了你都没输完，至于用什么，先卖个关子，待会儿会进行配置。（以上说法其实还是有些太偏激，因为比赛的时候确实是争分夺秒，要是熟悉配置的话这样整准没问题，否则的话还是老老实实整黑框框比较好，不要捡了芝麻丢了西瓜）  
 
 接下来，我们的代码工作区的编译器就配置好了，就要开始动 VSCode 的工作区配置文件了，也就是前文说到过的很重要的 `.vscode` 文件夹，首先在 `.vscode` 里新建一个文件，文件名称叫做 `template.code-snippets` ，这是我们的模板文件，准确来说它是 VS Code 用户自定义代码片段的配置格式。那是什么呢，比如你在 `.cpp` 文件中，想要写一个 `for循环` ，当你刚输入 for 三个字符时，可以看到出现了一个候选项  
 
-![alt text](image-15.png){width=400px}  
+![alt text](/png/image-15.png){width=400px}  
 
 此时你摁下 `回车` 或者 `TAB` 键，会发现直接补全了 `for循环` 的基本结构，这就是模板，而我们的 `template.code-snippets` 文件就可以提供这种功能，详细的文件内容如下：  
 
@@ -225,15 +235,15 @@ int main(){
 
 以上就是刚刚的文件的各个字段的说明，按照我所提供的`template.code-snippets` 文件，当你打开一个全新的空的cpp文件时，会有如下操作：  
 
-![alt text](image-16.png){width=400px}
+![alt text](/png/image-16.png){width=400px}
 
 输入 `nor` 直接回车：  
 
-![alt text](image-17.png){width=600px}  
+![alt text](/png/image-17.png){width=600px}  
 
 此时你的对手还在慢慢的敲 `#inclu……` 你就已经领先一大截了。现在讲一下上面提供的模板代码的基本构造：  
 
-![alt text](image-18.png){width=800px}  
+![alt text](/png/image-18.png){width=800px}  
 
 按照框选的框色分为四个部分：
 
@@ -241,7 +251,7 @@ int main(){
   此部分的代码为仅在本地运行时会被成功编译的代码，详细拆开来看，此处有一行关键代码为 `#ifdef LOCAL` 它就是确保这部分代码仅在本地运行时才会被成功编译的关键，至于原理，如下：  
   首先仍旧是展开我们的 `.vscode` 文件夹，可以看到里面有一个自动生成的文件叫做 `task.json` ，打开它可以看到有一个字段是 `"args"` ，在里面那添加上参数 ` -DLOCAL` ，意思就是在本地编译时的 `LOCAL` 变量会被宏定义，也就能够达到 `#ifdef LOCAL` 的内容仅仅只在本地才会被编译以及运行的目的，因为在提交代码时，我们提交的是源代码，包含 `#ifdef LOCAL` 的那部分内容即使到达了评测机，但是评测机在编译你的代码时并没有 ` -DLOCAL` 参数，对应的内容也就不会被评测机运行  
 
-  ![alt text](image-19.png){width=800px}  
+  ![alt text](/png/image-19.png){width=800px}  
   
   对于 `#ifdef LOCAL` 里面的内容，下面是一些解释：  
   
@@ -255,11 +265,11 @@ int main(){
     ```
     所以，看到这里，你该明白你是不是应该在这里创建两个文件了，创建好过后，你可以拖动它用下图一样的布局方式进行打开  
 
-    ![alt text](image-20.png){width=800px}  
+    ![alt text](/png/image-20.png){width=800px}  
 
     至此你就已经可以开始按照下图的方法愉快的写题啦：  
 
-    ![alt text](image-21.png){width=1200px}  
+    ![alt text](/png/image-21.png){width=1200px}  
 
   - `clock_t` 变量：  
     
@@ -276,11 +286,11 @@ int main(){
 
 到这里，有的同学可能会有疑问，他就会说：“学长学长，为什么我加上了那个 "-DLOCAL" 过后，我的代码里面那一块还是灰色的呢？”其实这个无伤大雅，但是为了满足部分强迫症同学，这里也做一个简要的说明吧，原因就是因为，你加上的那个参数只是告诉编译器在编译时会有这么一个东西需要被宏定义，但是你的编辑器，也就是 `vscode` 并不知道，因为你还没告诉他，所以他会一直以为这一段代码依旧失效，所以要解决这个问题，你只需要告诉他一声就好啦：打开设置（快捷键是【ctrl + ,】），然后直接搜索 `define` 按照如下图这样添加一个就好啦  
 
-![alt text](image-22.png){width=400px}
+![alt text](/png/image-22.png){width=400px}
 
 关于之前提到的自动保存，依旧是打开设置，直接搜索 `save` 然后按照下图设置就好了  
 
-![alt text](image-23.png){width=400px}  
+![alt text](/png/image-23.png){width=400px}  
 
 至此，基础的配置就完全完成了，下面的东西你可以就可以直接跳过去到第二部分了  
 
@@ -290,14 +300,14 @@ int main(){
 
 对于 `ACMer` 我们的 `VS Code` 插件市场里有这么一个插件:  
 
-![alt text](image-24.png){width=600px}  
+![alt text](/png/image-24.png){width=600px}  
 
 具有探索精神的冒险家们可以自己去探索它的用法  
 
 至于 `VSCode` 的主题，你可以直接在上方的搜索框中先输入一个 `>` 符号转到命令模式，然后输入 `theme` 在弹出来的候选项中可以对主题进行设置，要是满足不了你的需求，你可以去插件市场下载俩主题，要是依旧满足不了你，那你可真是，只能打开你的 `bilibili` 然后自己搜去吧😄😄😄  
 
 ---
-至此，所有关于 VS Code 的事情就讲差不多了，剩的自己探索去吧
+至此，所有关于 VS Code 的事情就讲差不多了（仅仅只针对算法竞赛选手，其余配置与习惯本教程概不负责），前面的区域以后慢慢探索吧（bushi
 ---
 
 ---
@@ -306,32 +316,32 @@ int main(){
 其实似乎是没什么可讲的，所以以下内容几乎是照抄一年前的一个基础讲解的文档了  
 
 1. 打开浏览器，然后打开插件拓展商店（如果是 `chrome` 浏览器，那么依旧是需要魔法）：  
-   ![alt text](image-25.png){width=400px}  
-   ![alt text](image-26.png){width=400px}  
+   ![alt text](/png/image-25.png){width=400px}  
+   ![alt text](/png/image-26.png){width=400px}  
 2. 脚本猫  OR  篡改猴：  
-   ![alt text](image-27.png){width=400px}  
+   ![alt text](/png/image-27.png){width=400px}  
    OR  
-   ![alt text](image-28.png){width=400px}  
+   ![alt text](/png/image-28.png){width=400px}  
    下载好过后再点右上角的拓展图标找到下载好的拓展，把这个小眼睛（也有可能是一颗小图钉📌）打开（如果是打开的就不用管）：  
-   ![alt text](image-29.png){width=400px}  
+   ![alt text](/png/image-29.png){width=400px}  
    然后点击 [这里](https://greasyfork.org/zh-CN) 去到我们的脚本下载页面（可能需要魔法，如果没魔法就找学长，或者叫学长把脚本打包发你自己导也行）  
    直接搜索插件（点击右侧的放大镜搜索）：codeforces better  
-   ![alt text](image-31.png){width=700px}  
+   ![alt text](/png/image-31.png){width=700px}  
    直接安装作者是“北极小狐”的这个插件，然后访问网站：codeforces.com（通过上面的网站脚本配置，codeforces已经是大部分中文了，可以先熟悉一下网站的页面）  
-   ![alt text](image-32.png){width=700px}  
+   ![alt text](/png/image-32.png){width=700px}  
 3. codeforces 基础用法讲解：  
    创建一个账号。然后转到contest（比赛）页面  
    Div.3,Div.4的倒数一二三题会涉及到算法，但是前面的题都是思维题，他这个题，ABCDE是按照难度排序的，越到后面越难，算法题不存在简单的，所以前面简单的都是思维题，然后通过之前网站脚本插件的设置，每点开一道题都会是这样的页面：  
-   ![alt text](image-33.png){width=800px}  
+   ![alt text](/png/image-33.png){width=800px}  
    红框是快捷翻译，右键它可以选择翻译途径，一般我们使用DeepL或者讯飞和彩云，有道翻译会有限制，其他两个需要挂上VPN，但是DeepL和讯飞都够用  
    然后可以划到页面最下方直接在这个区域提交代码：  
-   ![alt text](image-34.png){width=800px}  
+   ![alt text](/png/image-34.png){width=800px}  
    这个区域是安装了脚本插件过后，插件提供的，原网页并没有，所以有时候会有这个地方快捷提交失败的时候，那么就得自己交：  
-   ![alt text](image-35.png){width=800px}  
+   ![alt text](/png/image-35.png){width=800px}  
    提交过后他会自己跳转到检测页面，就不多赘述了  
    基本用法就是如此  
 4. 然后最后还有一点就是：  
-   ![alt text](image-36.png){width=800px}  
+   ![alt text](/png/image-36.png){width=800px}  
    官方会不定时发布比赛，打这个比赛的话，会有积分（原理类似某某游戏巅峰赛积分）大一第一学期结束打到1200就行了（前六场请珍惜，类似于定级赛，前六场是上大分的好机会，6场过后就会开始掉喽，所以尽量挑div3，4打（1，2都很难（当然，前两题还是可以等比赛结束后参与一场vp去试试）））  
    平时练题可以转到题单页面去  
 ---
